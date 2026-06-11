@@ -1,0 +1,20 @@
+git_commands.txt
+try { . "c:\Users\Govind Lotlikar\AppData\Local\Programs\Microsoft VS Co...
+   4 git init                                                                   
+  13 git status                                                                 
+  14 git add testing.py                                                         
+  15 git status                                                                 
+  16 git rm --cached testing.py                                                 
+  17 git status                                                                 
+  18 git add testing.py                                                         
+  19 git status                                                                 
+  20 git commit -m "added testing file"                                         
+  21 git status                                                                 
+  22 rm testing.py                                                              
+  23 dir                                                                        
+  24 git status                                                                 
+  25 git restore testing.py                                                     
+
+
+PS D:\Users\Govind Lotlikar\Documents\Git> 
+
